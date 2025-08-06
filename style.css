@@ -1,0 +1,368 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+   font-family: "Poppins", sans-serif;
+}
+body{
+    background-color: black;
+    color: white;
+}
+
+#header{
+    background-image: url(rus.jpg);
+    width: 100%;
+    height: 100vh;
+    background-size: calc(800px);
+    background-position: left;
+
+}
+
+.container{
+    padding: 10px 10%;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.logo{
+    width: 100px;
+}
+nav ul li {
+    display: inline-block;
+    list-style: none;
+    margin: 1rem;
+}
+
+nav ul li a{
+    color: black;
+    text-decoration: none;
+    font-size: 1.2rem;
+}
+nav ul li a:hover{
+    color: brown;
+}
+.headertext{
+    margin-top: 20% ;
+    font-size: 1rem;
+}
+
+.headertext h1{
+    font-size: 2rem;
+    margin-top: 20px;
+
+}
+.headertext p{
+    font-size: 2rem;
+    color: white;
+}
+
+
+
+/* ####################################about######################## */
+#about{
+    padding: 80px 0;
+}
+
+.row{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+.coloum1{
+    flex-basis: 35%;
+}
+.coloum1 img{
+    width: 100%;
+    border-radius: 20px;
+}
+.coloum2{
+    flex-basis: 60%;
+}
+.coloum2 h2{
+    font-size: 1.5rem;
+    font-weight: 500;
+    text-decoration: none;
+}
+.coloum2 h2:hover{
+    color: brown;
+}
+.tabtitles{
+    display: flex;
+    margin-top: 10px;
+    margin-bottom: 40px;
+    margin-left: 0;
+}
+.title{
+    margin-top: 10px;
+    margin-left: 40px;
+    font-size: 1rem;
+    font-weight: 400;
+    cursor: pointer;
+    position: relative;
+}
+.tabcontent ul li{
+    list-style: none;
+    padding: 8px 0;
+    
+
+}
+.tabcontent ul li span{
+    font-size: 12px;
+    color: brown;
+}
+/* .tabcontent{
+    display: none 
+ } */
+.activetab{
+    display: block;
+}
+
+/* .skill{
+    display: none;
+}
+
+.experience{
+    display: none;
+}
+
+.education{
+    display: none;
+}
+
+.title3:hover.education{
+    display: inline;
+    
+} */
+#services{
+    padding: 10px 0;
+}
+
+.serviceslist{
+ display: flex;
+ justify-content: space-between;
+ gap: 40px;
+ align-items: center;
+}
+
+.subtitle{
+    margin-top: 10px;
+    margin-bottom: 15px;
+    font-size: 2rem;
+}
+
+.serviceslist h3{
+    padding-left: 10px;
+    margin-bottom: 10px;
+    margin-top: 5px;
+    font-size: 2rem;
+    color:lightblue;
+}
+.serviceslist p{
+    margin-top: 5px;
+    font-size: 1rem;
+    padding-left: 10px;
+}
+.serviceslist a{
+    color: white;
+    width: 3rem;
+    height: 2rem;
+    text-decoration: none;
+    text-align: center;
+    padding-top: 3px;
+    padding-bottom: 3px;
+    padding-left: 10px;
+
+
+}
+
+.serviceslist a:hover{
+    background-color: red;
+    border-radius: 60px;
+}
+
+.serviceslist div{
+    background-color: rgb(67, 64, 64);
+    margin-bottom: 50px;
+    border-radius: 10px;
+    transition: background,0.3s,transform,0.3s;
+}
+.serviceslist div i{
+    font-size: 2rem;
+    text-align: center;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 20px;
+}
+
+.serviceslist div:hover{
+    background-color: #ff004f;
+    transform: translatey(-10px);
+}
+
+
+#portfolio{
+    margin-bottom: 50px 0;
+}
+
+.worklist{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+.work{
+    border-radius: 10px;
+    transition: background,0.3s,tranform,0.3s;
+
+}
+.work img{
+    width: 100%;
+    border-radius: 10px;
+    
+}
+.layer h3{
+padding-top: 10px;
+padding-bottom: 10px;
+
+}
+.layer p{
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+
+.work:hover{
+    transform: translatey(-10px);
+    background-color: #ff004f;
+}
+.layer a{
+    background-color: white;
+    font-size: 2rem;
+    border-radius: 50%;
+    margin: auto;
+}
+
+.btn{
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    padding-top: 30px;
+    padding-bottom: 30px;
+    font-size: 1.5rem;
+    color:white;
+    border: 2px solid white;
+    margin: 50px auto;
+    width: 150px;
+    height: 100px;
+    border-radius: 6px;
+    transition: background 0.3s ease-in;
+}
+
+.btn:hover{
+    background-color: #ff004f;
+    
+}
+
+.contactleft{
+    flex-basis: 30%;
+}
+.contactright{
+    flex-basis: 60%;
+}
+
+.contactleft p{
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+.contactleft p i{
+    color: rgb(42, 179, 225);
+}
+
+.socialicons a{
+    font-size: 2rem;
+    color: white;
+    transition: transform,0.5s;
+    display: inline-block;
+    padding-bottom: 20px;
+}
+.socialicons a:hover{
+    background-color: #ff004f;
+   transform:translatey(-5px);
+}
+
+.cvbtn{
+    font-size: 1rem;
+    display: inline-block;
+    border: 2px solid white;
+    text-decoration: none;
+    border-radius: 10px;
+    background-color:#ff004f;
+    color: white;
+    width: 50%;
+    height: 20%;
+    text-align: center;
+  
+
+}
+.cvbtn a{
+    font-size: 1rem;
+    height: 20px;
+    width: 50%;
+  
+}
+
+.contactright form{
+    width: 100%;
+}
+form input,form textarea{
+    width: 100%;
+    border: firebrick;
+    background-color:#262626;
+    padding: 20px;
+    margin: 10px;
+    color: white;
+    font-size: 1rem;
+    border-radius: 6px;
+    outline: none;
+
+}
+
+.primarybtn{
+    width: 20%;
+    cursor: pointer;
+}
+
+.copyright{
+    width: 100%;
+    text-align: center;
+    margin-top: 20px;
+    background-color: #262626;
+    font-size: 1.5rem;
+    padding: 20px 0;
+    font-weight: 500;
+}
+
+
+
+@media(max-width:600px){
+    #header{
+        background-image: url(rus.jpg)
+        
+        
+    }
+    .headertext h1{
+        font-size: 1rem;
+    }
+    .serviceslist{
+        flex-direction: column;
+    }
+    .worklist{
+        flex-direction: column;
+    }
+    nav{
+        display: inline;
+    }
+}
